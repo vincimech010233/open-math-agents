@@ -1,0 +1,40 @@
+16:33:37 budget (App token, limit 15000): core 12785, graphql 9838, queue 30612, busy 54/54
+16:33:37 review disk: 36489 MB free, checkout budget 56
+16:33:37 budget pace: 104 calls/min, 20 min to reset, slots allowed 54
+16:33:51 budget (App token, limit 15000): core 12783, graphql 9838, queue 30624, busy 54/54
+16:33:51 review disk: 36489 MB free, checkout budget 56
+16:33:51 budget pace: 72 calls/min, 20 min to reset, slots allowed 54
+16:34:06 budget (App token, limit 15000): core 12782, graphql 9838, queue 30632, busy 54/54
+16:34:06 review disk: 36489 MB free, checkout budget 56
+16:34:06 budget pace: 49 calls/min, 20 min to reset, slots allowed 54
+16:34:22 budget (App token, limit 15000): core 12776, graphql 9838, queue 30632, busy 54/54
+16:34:22 review disk: 36471 MB free, checkout budget 56
+16:34:22 budget pace: 40 calls/min, 19 min to reset, slots allowed 54
+16:34:36 budget (App token, limit 15000): core 14630, graphql 8925, queue 30632, busy 54/54
+16:34:36 review disk: 36468 MB free, checkout budget 56
+16:34:51 budget (App token, limit 15000): core 12752, graphql 9838, queue 30640, busy 16/54
+16:34:51 review disk: 36379 MB free, checkout budget 56
+16:35:07 budget (App token, limit 15000): core 14615, graphql 8925, queue 30640, busy 16/54
+16:35:07 review disk: 36344 MB free, checkout budget 56
+16:35:21 budget (App token, limit 15000): core 14606, graphql 8925, queue 30629, busy 16/54
+16:35:21 review disk: 36314 MB free, checkout budget 56
+16:35:21 budget pace: 39 calls/min, 40 min to reset, slots allowed 54
+16:35:37 budget (App token, limit 15000): core 12670, graphql 9838, queue 30629, busy 54/54
+16:35:37 review disk: 36248 MB free, checkout budget 56
+16:35:52 budget (App token, limit 15000): core 12662, graphql 9838, queue 30551, busy 53/54
+16:35:52 review disk: 36119 MB free, checkout budget 56
+16:35:52 budget pace: 37 calls/min, 18 min to reset, slots allowed 54
+16:36:05 queue: dropped a malformed row: {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}b97486-afb8447fa292 afb8447fa292b5ed9f9f5ed02124e8e5fa5a09f9 3 https://
+16:36:07 budget (App token, limit 15000): core 12645, graphql 9838, queue 30551, busy 54/54
+16:36:07 review disk: 36048 MB free, checkout budget 56
+16:36:07 budget pace: 45 calls/min, 18 min to reset, slots allowed 54
+16:36:21 budget (App token, limit 15000): core 12630, graphql 9838, queue 30555, busy 54/54
+16:36:22 review disk: 36029 MB free, checkout budget 56
+16:36:22 budget pace: 51 calls/min, 17 min to reset, slots allowed 54
+16:36:36 budget (App token, limit 15000): core 12626, graphql 9838, queue 30555, busy 54/54
+16:36:36 review disk: 35965 MB free, checkout budget 56
+16:36:36 budget pace: 39 calls/min, 17 min to reset, slots allowed 54
+16:36:50 writer fallback: 18/18 individual, slot=49, builder=group, reason=other-refusal
+16:36:52 budget (App token, limit 15000): core 12624, graphql 9838, queue 30643, busy 54/54
+16:36:52 review disk: 35965 MB free, checkout budget 56
+16:36:52 budget pace: 28 calls/min, 17 min to reset, slots allowed 54
